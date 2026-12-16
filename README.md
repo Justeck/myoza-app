@@ -8,7 +8,7 @@
 A training and nutrition coach for Android phones and Wear OS watches.
 
 ![Status](https://img.shields.io/badge/status-private%20testing-FF6B1F)
-![Platforms](https://img.shields.io/badge/Android%2011%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
+![Platforms](https://img.shields.io/badge/Android%2014%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-9-5B5B66)
 ![Source](https://img.shields.io/badge/source-closed-5B5B66)
 
