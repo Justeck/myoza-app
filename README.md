@@ -1,0 +1,102 @@
+<div align="center">
+
+<a href="https://myoza.app"><img src="images/myoza.png" alt="Myoza on a phone and a watch. Train, eat and recover." width="100%" /></a>
+
+# Myoza
+
+**Train, eat and recover in one place.**<br/>
+A training and nutrition coach for Android phones and Wear OS watches.
+
+![Status](https://img.shields.io/badge/status-private%20testing-FF6B1F)
+![Platforms](https://img.shields.io/badge/Android%2011%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-9-5B5B66)
+![Source](https://img.shields.io/badge/source-closed-5B5B66)
+
+[**Website**](https://myoza.app) &nbsp;·&nbsp; [Progress](#progress) &nbsp;·&nbsp; [Changelog](CHANGELOG.md) &nbsp;·&nbsp; [Privacy](https://myoza.app/privacy) &nbsp;·&nbsp; [Contact](mailto:support@myoza.app)
+
+</div>
+
+> [!NOTE]
+> Myoza is in private testing and not in any app store yet. This page shows what it does and how the work is going. The source code is not published here.
+
+## What it does
+
+Myoza guides your workout set by set, logs your food in seconds and records your runs. It knows how you slept and what you lifted, so tomorrow's plan fits you.
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="images/app-today-en.webp" alt="Today screen with a full-body workout ready to start" /></td>
+<td width="33%" align="center"><img src="images/app-live.webp" alt="Live workout: leg press at 135 kg with the plates for each side" /></td>
+<td width="33%" align="center"><img src="images/app-food-en.webp" alt="Food diary with 1,217 calories and 60 grams of protein left" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Your day</b><br/>Today's workout, food and recovery on one screen.</td>
+<td valign="top"><b>Every set, guided</b><br/>Weight, plates, rest and the next exercise. Suggestions come from what you really lifted.</td>
+<td valign="top"><b>Lunch in one tap</b><br/>Usual meals, barcode and label scanning, photos, and 16,000 foods to search.</td>
+</tr>
+<tr>
+<td align="center"><img src="images/app-run.webp" alt="An afternoon run with laps, pace and the route" /></td>
+<td align="center"><img src="images/app-library-en.webp" alt="Exercise library with illustrated exercises" /></td>
+<td align="center"><img src="images/app-cards.webp" alt="Readiness, body weight and food cards" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Runs, walks, hikes and rides</b><br/>GPS, live pace and laps, then splits, climb and heart rate zones.</td>
+<td valign="top"><b>More than 700 exercises</b><br/>Illustrated, with common mistakes and alternatives.</td>
+<td valign="top"><b>Know when to rest</b><br/>Sleep, heart rate and training in one score you can open and understand.</td>
+</tr>
+</table>
+
+## On your wrist
+
+Leave the phone in the locker. The watch app runs the whole workout and syncs when you are back.
+
+<table>
+<tr>
+<td align="center"><img src="images/watch-set.webp" width="190" alt="Watch: leg press, 135 kg, set 1 of 3" /><br/><b>Start</b></td>
+<td align="center"><img src="images/watch-plates.webp" width="190" alt="Watch: deadlift at 155 kg with the plates for each side" /><br/><b>Load the bar</b></td>
+<td align="center"><img src="images/watch-lift.webp" width="190" alt="Watch: set timer and heart rate" /><br/><b>Lift</b></td>
+<td align="center"><img src="images/watch-food.webp" width="190" alt="Watch: calories, protein and carbs left today" /><br/><b>Eat</b></td>
+</tr>
+</table>
+
+## In nine languages
+
+English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chinese.
+
+<p align="center">
+<img src="images/app-today-it.webp" width="230" alt="Today screen in Italian" />&nbsp;&nbsp;
+<img src="images/app-today-ar.webp" width="230" alt="Today screen in Arabic, right to left" />&nbsp;&nbsp;
+<img src="images/app-today-zh.webp" width="230" alt="Today screen in Chinese" />
+</p>
+
+## Progress
+
+| Working in the test version | Being built | Planned |
+|---|---|---|
+| Guided workouts on phone and watch | Build a workout on the spot | Friends, clubs and challenges |
+| Plans, plan builder and progression | Live sync between devices | Form videos in slow motion |
+| Food diary, barcode, labels and photos | More screens checked in all nine languages | Running plans and offline maps |
+| More than 1,800 recipes and a week plan | The web app | iPhone |
+| GPS activities with splits and zones | | |
+| Readiness, sleep and body tracking | | |
+| Coach (AI), optional | | |
+
+The first public release will not come before March 2027. See the [changelog](CHANGELOG.md) for what changed recently.
+
+## How it is made
+
+- **Native.** Kotlin, Jetpack Compose and Compose for Wear OS.
+- **Works offline.** Workouts, food and progress live on your phone. Nothing in the gym needs a signal.
+- **Numbers you can trust.** Weights, calories and targets come from tested rules, never from an AI guess.
+- **Private.** No ads, and your data is never sold. You can export or delete everything.
+
+## Questions
+
+Write to [support@myoza.app](mailto:support@myoza.app). Found a security problem? Please read the [security policy](SECURITY.md) first.
+
+---
+
+<div align="center">
+<sub>© 2026 Myoza. All rights reserved. The pictures, text and design on this page may not be copied or reused; see <a href="LICENSE">LICENSE</a>.<br/>
+Myoza is for general fitness and wellness. It is not a medical device. Google Play, Wear OS and Android are trademarks of Google LLC. Data sources: <a href="https://myoza.app/credits">credits</a>.</sub>
+</div>
