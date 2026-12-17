@@ -81,7 +81,7 @@ English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chine
 | Readiness, sleep and body tracking | | |
 | Coach (AI), optional | | |
 
-The first public release will not come before March 2027. See the [changelog](CHANGELOG.md) for what changed recently.
+The first public release is planned for Q2 2027. See the [changelog](CHANGELOG.md) for what changed recently.
 
 ## How it is made
 
