@@ -52,8 +52,8 @@ Leave the phone in the locker. The watch app runs the whole workout and syncs wh
 
 <table>
 <tr>
-<td align="center"><img src="images/watch-set.webp" width="190" alt="Watch: leg press, 135 kg, set 1 of 3" /><br/><b>Start</b></td>
-<td align="center"><img src="images/watch-plates.webp" width="190" alt="Watch: deadlift at 155 kg with the plates for each side" /><br/><b>Load the bar</b></td>
+<td align="center"><img src="images/watch-set.webp" width="190" alt="Watch: back squat, 87.5 kg, set 1 of 2" /><br/><b>Start</b></td>
+<td align="center"><img src="images/watch-plates.webp" width="190" alt="Watch: squat at 90 kg with the plates for each side" /><br/><b>Load the bar</b></td>
 <td align="center"><img src="images/watch-lift.webp" width="190" alt="Watch: set timer and heart rate" /><br/><b>Lift</b></td>
 <td align="center"><img src="images/watch-food.webp" width="190" alt="Watch: calories, protein and carbs left today" /><br/><b>Eat</b></td>
 </tr>
