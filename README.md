@@ -26,7 +26,7 @@ Myoza guides your workout set by set, logs your food in seconds and records your
 <table>
 <tr>
 <td width="33%" align="center"><img src="images/app-today-en.webp" alt="Today screen with a full-body workout ready to start" /></td>
-<td width="33%" align="center"><img src="images/app-live.webp" alt="Live workout: leg press at 135 kg with the plates for each side" /></td>
+<td width="33%" align="center"><img src="images/app-live.webp" alt="Live workout: leg press at 135 kg, set 1 of 2" /></td>
 <td width="33%" align="center"><img src="images/app-food-en.webp" alt="Food diary with 1,217 calories and 60 grams of protein left" /></td>
 </tr>
 <tr>
@@ -35,7 +35,7 @@ Myoza guides your workout set by set, logs your food in seconds and records your
 <td valign="top"><b>Lunch in one tap</b><br/>Usual meals, barcode and label scanning, photos, and 16,000 foods to search.</td>
 </tr>
 <tr>
-<td align="center"><img src="images/app-run.webp" alt="An afternoon run with laps, pace and the route" /></td>
+<td align="center"><img src="images/app-run.webp" alt="A run with laps, pace and the route" /></td>
 <td align="center"><img src="images/app-library-en.webp" alt="Exercise library with illustrated exercises" /></td>
 <td align="center"><img src="images/app-cards.webp" alt="Readiness, body weight and food cards" /></td>
 </tr>
