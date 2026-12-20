@@ -83,6 +83,20 @@ English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chine
 
 The first public release is planned for Q2 2027. See the [changelog](CHANGELOG.md) for what changed recently.
 
+## Plans
+
+Free is the real app, and it stays free: unlimited logging of workouts, food, body and GPS activities, the full watch app, programmes and next-weight suggestions, barcode and micronutrients, the meal planner, medication and supplement reminders, cycle tracking, the feed and clubs, charts for the last 3 months, backup, import and export. No ads in any plan, and no account needed for what works on your phone.
+
+| | Price | What it adds |
+|---|---|---|
+| **Free** | €0, forever | Everything above |
+| **Plus** | €2.99 a month or €27.99 a year, or Plus Lifetime €94.99 once | Full history, training blocks, adaptive calorie targets, insights, the full web app and live sync, leaderboards, themes, Coach with your own OpenAI or Claude key. 7 days free to try. |
+| **Plus + AI** | €6.99 a month or €64.99 a year | Everything in Plus, and Coach with no key: on your watch and the web, a morning plan and a weekly review, form checks on your videos, Coach Energy every month |
+| **AI add-on** | €3.99 a month or €39.99 a year | For Plus Lifetime owners: what Plus + AI adds |
+| **Energy Bars** | 1 for €3.99, 3 for €11.49, 6 for €21.99 | Another 100% for your Coach; they never expire |
+
+Prices in euro with VAT; other countries have their own. Plans start at launch, through Google Play. See [myoza.app](https://myoza.app/#plans).
+
 ## How it is made
 
 - **Native.** Kotlin, Jetpack Compose and Compose for Wear OS.
