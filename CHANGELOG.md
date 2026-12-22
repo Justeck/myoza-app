@@ -2,6 +2,19 @@
 
 Myoza is in private testing. These are the test versions.
 
+## 0.6.7 (21 December 2026)
+
+- **Coach (AI) does it for you:** log food from a sentence or a photo, start, change and finish workouts, and change goals and settings. What it did comes with Undo. It works on the phone and on the watch.
+- **Workouts on the spot:** say how long you have, where you are and what you want to train. Quick workouts on the watch.
+- **37 nutrients** in foods, labels and supplements. What isn't known is never shown as zero.
+- **No account needed** for everything that works on your phone.
+
+## 0.6.4 to 0.6.6 (16 and 17 December 2026)
+
+- The watch speaks your phone's language and uses the same units.
+- Metric and imperial also switch ml and fl oz.
+- Android 14 and Wear OS 4 are the minimum.
+
 ## 0.6 (December 2026)
 
 - **GPS activities:** record runs, walks, hikes and rides, then see splits, climb, pace and heart rate zones. Trim or correct an activity afterwards.

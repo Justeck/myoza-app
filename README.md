@@ -8,6 +8,7 @@
 A training and nutrition coach for Android phones and Wear OS watches.
 
 ![Status](https://img.shields.io/badge/status-private%20testing-FF6B1F)
+![Test version](https://img.shields.io/badge/test%20version-0.6.7-FF6B1F)
 ![Platforms](https://img.shields.io/badge/Android%2014%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-9-5B5B66)
 ![Source](https://img.shields.io/badge/source-closed-5B5B66)
@@ -21,7 +22,7 @@ A training and nutrition coach for Android phones and Wear OS watches.
 
 ## What it does
 
-Myoza guides your workout set by set, logs your food in seconds and records your runs. It knows how you slept and what you lifted, so tomorrow's plan fits you.
+Myoza guides your workout set by set, logs your food in seconds and records your runs. It knows how you slept and what you lifted, so tomorrow's plan fits you. No account needed for what works on your phone.
 
 <table>
 <tr>
@@ -43,6 +44,23 @@ Myoza guides your workout set by set, logs your food in seconds and records your
 <td valign="top"><b>Runs, walks, hikes and rides</b><br/>GPS, live pace and laps, then splits, climb and heart rate zones.</td>
 <td valign="top"><b>More than 700 exercises</b><br/>Illustrated, with common mistakes and alternatives.</td>
 <td valign="top"><b>Know when to rest</b><br/>Sleep, heart rate and training in one score you can open and understand.</td>
+</tr>
+</table>
+
+## Tell Coach, and it's done
+
+Write it the way you'd say it, or send a photo. Coach (AI) logs it, builds it or changes it, and you can undo it. It is optional, and works in all nine languages.
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="images/app-coach1.webp" alt="Coach logs a banana and a coffee for lunch, 116 kcal, with Change and Undo" /></td>
+<td width="33%" align="center"><img src="images/app-coach2.webp" alt="Coach builds a 20-minute dumbbell workout with three exercises, ready to start" /></td>
+<td width="33%" align="center"><img src="images/app-coach4.webp" alt="Coach moves today's workout to tomorrow, with Open and Undo" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Log it</b><br/>Food, weight, water or a set, in one sentence.</td>
+<td valign="top"><b>Build it</b><br/>Say how long you have and what's around you.</td>
+<td valign="top"><b>Change it</b><br/>Move a workout, swap an exercise or adjust a goal.</td>
 </tr>
 </table>
 
@@ -71,15 +89,16 @@ English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chine
 
 ## Progress
 
-| Working in the test version | Being built | Planned |
+| Working in the test version | Being built for launch | After launch |
 |---|---|---|
-| Guided workouts on phone and watch | Build a workout on the spot | Friends, clubs and challenges |
-| Plans, plan builder and progression | Live sync between devices | Form videos in slow motion |
-| Food diary, barcode, labels and photos | More screens checked in all nine languages | Running plans and offline maps |
-| More than 1,800 recipes and a week plan | The web app | iPhone |
-| GPS activities with splits and zones | | |
-| Readiness, sleep and body tracking | | |
-| Coach (AI), optional | | |
+| Guided workouts, with weights from your own history | Training blocks and lighter weeks | iPhone and Apple Watch |
+| The watch app, with heart rate and rep counting | Running plans, saved routes and offline maps | Garmin watches |
+| Workouts built on the spot | Form videos in slow motion | Spoken coaching and voice control |
+| Food by barcode, label, photo, sentence or search | Mobility and breathing | |
+| 37 nutrients, recipes and the meal planner | Friends, clubs and challenges | |
+| Coach that logs, builds, changes and undoes, also on the watch | The web app and live sync | |
+| GPS runs, walks, hikes and rides on the phone | | |
+| Weight, sleep, readiness, cycle and reminders | | |
 
 The first public release is planned for Q2 2027. See the [changelog](CHANGELOG.md) for what changed recently.
 
