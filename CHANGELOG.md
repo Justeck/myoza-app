@@ -2,6 +2,16 @@
 
 Myoza is in private testing. These are the test versions.
 
+## 0.6.8 (DATE)
+
+- **Runs and routes:** maps you can save for offline, runs recorded on the watch alone, and the phone's run on your wrist. Your start, finish and private places stay out of shared routes. GPX, TCX and FIT files in and out.
+- **Health Connect:** runs, walks, hikes, rides and swims are saved there too, if you want.
+- **Training:** take a break and come back lighter, sore areas are respected, and home programmes get harder without weights. A new picture of the muscles you work.
+- **Food:** what you burn, with an honest range, a weekly check-in, a page for all nutrients, and a shopping list that leaves out what you have at home.
+- **Health:** medications and supplements with days off, supply and dose changes, logging when you're ill, and a daily check-in with your mood.
+- **Easier to read:** larger workout numbers, higher contrast, and fewer numbers if you prefer.
+- **Coach (AI)** makes recipes, plans your week and keeps the shopping list.
+
 ## 0.6.7 (21 December 2026)
 
 - **Coach (AI) does it for you:** log food from a sentence or a photo, start, change and finish workouts, and change goals and settings. What it did comes with Undo. It works on the phone and on the watch.

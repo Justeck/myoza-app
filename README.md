@@ -8,7 +8,7 @@
 A training and nutrition coach for Android phones and Wear OS watches.
 
 ![Status](https://img.shields.io/badge/status-private%20testing-FF6B1F)
-![Test version](https://img.shields.io/badge/test%20version-0.6.7-FF6B1F)
+![Test version](https://img.shields.io/badge/test%20version-0.6.8-FF6B1F)
 ![Platforms](https://img.shields.io/badge/Android%2014%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-9-5B5B66)
 ![Source](https://img.shields.io/badge/source-closed-5B5B66)
@@ -92,12 +92,12 @@ English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chine
 | Working in the test version | Being built for launch | After launch |
 |---|---|---|
 | Guided workouts, with weights from your own history | Training blocks and lighter weeks | iPhone and Apple Watch |
-| The watch app, with heart rate and rep counting | Running plans, saved routes and offline maps | Garmin watches |
+| The watch app, with heart rate and rep counting | Running plans and saved routes | Garmin watches |
 | Workouts built on the spot | Form videos in slow motion | Spoken coaching and voice control |
 | Food by barcode, label, photo, sentence or search | Mobility and breathing | |
 | 37 nutrients, recipes and the meal planner | Friends, clubs and challenges | |
 | Coach that logs, builds, changes and undoes, also on the watch | The web app and live sync | |
-| GPS runs, walks, hikes and rides on the phone | | |
+| GPS runs, walks, hikes and rides on phone and watch, with maps | | |
 | Weight, sleep, readiness, cycle and reminders | | |
 
 The first public release is planned for Q2 2027. See the [changelog](CHANGELOG.md) for what changed recently.
