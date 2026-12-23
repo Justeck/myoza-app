@@ -1,6 +1,6 @@
 # Changelog
 
-Myoza is in private testing. These are the test versions.
+Myoza is in private testing. These are all the test versions since the first one, newest first.
 
 ## 0.6.8 (23 December 2026)
 
@@ -19,24 +19,113 @@ Myoza is in private testing. These are the test versions.
 - **37 nutrients** in foods, labels and supplements. What isn't known is never shown as zero.
 - **No account needed** for everything that works on your phone.
 
-## 0.6.4 to 0.6.6 (16 and 17 December 2026)
+## 0.6.6 (17 December 2026)
 
-- The watch speaks your phone's language and uses the same units.
-- Metric and imperial also switch ml and fl oz.
+- The watch speaks the phone's language at once, with short exercise names and the same units.
+- No English gym words left in exercise names in Italian, German, French, Spanish and Portuguese.
+- GPS checked for accuracy and battery use.
+
+## 0.6.5 (16 December 2026)
+
+- Metric and imperial switch volume too (ml, fl oz).
+
+## 0.6.4 (16 December 2026)
+
 - Android 14 and Wear OS 4 are the minimum.
 
-## 0.6 (December 2026)
+## 0.6.3 (16 December 2026)
 
-- **GPS activities:** record runs, walks, hikes and rides, then see splits, climb, pace and heart rate zones. Trim or correct an activity afterwards.
-- **Food:** recurring meals, and ideas that fill what is left of your day.
-- **Nine languages:** many screens now fit better and read correctly, including Arabic and Chinese.
-- **Privacy:** separate questions before any health data is kept, backed up or used by Coach.
-- **Backup:** a clear switch, and health data stays out if you say no.
-- **Coach:** always uses the newest model, and its answers can be reported.
+- Units in their own script in Arabic and Chinese.
 
-## 0.5 (December 2026)
+## 0.6.2 (16 December 2026)
 
-- The food diary, recipes and week plan.
-- The watch app runs a whole workout by itself.
-- A new design on the phone and the watch.
-- Accounts with backup.
+- About 2,600 texts and exercise names corrected in eight languages.
+- The phone no longer says the watch app is missing after an update.
+
+## 0.6.1 (16 December 2026)
+
+- Coach always uses the newest release of its model.
+
+## 0.6.0 (16 December 2026)
+
+The largest step so far: 6 days and several rounds of review.
+
+- **GPS:** runs, walks, hikes and rides with splits, climb, pace and heart rate zones.
+- **Nine languages.**
+- **Training:** supersets and circuits, drop sets, distance exercises, a flexible week, a muscle map, workouts on the watch alone.
+- **Food:** recurring meals, a tray for quick logging, ideas that fill what is left of the day, import from other food apps.
+- **Body:** smart scales compared with each other, measurements and history charts.
+- Today can be arranged, search finds everything, and all your data can be exported.
+- Separate questions before any health data is kept, backed up or used by Coach; app lock.
+
+## 0.5.3 (10 December 2026)
+
+- Reset or delete the account in Settings.
+- An exercise’s picture grows from the library into its page.
+
+## 0.5.2 (9 December 2026)
+
+A design pass over every main screen.
+
+- Exercise pictures are never cropped, with one large demonstration.
+- One clear main button while lifting.
+- A food card on Today, and calmer Progress and Food pages.
+- The split plate as the new mark.
+
+## 0.5.1 (2 December 2026)
+
+- Every version of phone, watch and server works with every other; an older app never overwrites a newer backup.
+- Cycle tracking with calendar and day logs, and import from Health Connect.
+- A notice on Today when the phone or the watch needs an update.
+
+## 0.5.0 (2 December 2026)
+
+Training and nutrition in one app.
+
+- **Food:** a diary with 16,000 foods, barcodes, labels read on the phone, meal photos, saved meals.
+- **Recipes** in regional packs, your own recipes, recipes from a link, a week plan with a shopping list.
+- **708 exercises** with pictures, filters and your own exercises.
+- Optional extras: caffeine and alcohol, fasting window, eating out, cycle.
+- Food on the watch, and food and water in Health Connect.
+- The new Myoza mark and the website.
+
+## 0.4.2 (1 December 2026)
+
+Includes 0.4.1, which had no build of its own.
+
+- Accounts work with the real service.
+- Moving from a local account to the cloud keeps your settings.
+
+## 0.4.0 (1 December 2026)
+
+- Accounts with a cloud backup, restored on a new phone.
+- Everything works offline; what needs AI waits and is answered later.
+- Import your gym’s plan and have it reviewed, with reasons for each change.
+- Guided sign-up, and feedback from inside the app.
+
+## 0.3.0 (1 December 2026)
+
+- The exercise library from A to Z.
+- Photograph a machine or a scale and Coach reads it.
+- Progress photos line up with each other, on the phone.
+- Weight goals with a limit, and a smoother way back between pages.
+
+## 0.2.0 (1 December 2026)
+
+- Coach picks the newest model by itself, and a stronger one for harder questions.
+- A morning brief, and questions about any exercise.
+
+## 0.1.1 (1 December 2026)
+
+- Changing the AI provider starts with a clean status.
+- First checks on a real phone and watch.
+
+## 0.1.0 (1 December 2026)
+
+The first working version.
+
+- **Phone:** a guided workout from the first set to the last, Today, progress, an exercise library, body weight, settings and first setup.
+- **Watch:** its own round app that logs without the phone, with heart rate, rep counting and a tile.
+- Every workout is kept step by step, so nothing is lost when the app or the phone stops.
+- Progression and readiness from your own history, without AI.
+- English and Italian.
