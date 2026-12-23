@@ -2,7 +2,7 @@
 
 Myoza is in private testing. These are the test versions.
 
-## 0.6.8 (DATE)
+## 0.6.8 (23 December 2026)
 
 - **Runs and routes:** maps you can save for offline, runs recorded on the watch alone, and the phone's run on your wrist. Your start, finish and private places stay out of shared routes. GPX, TCX and FIT files in and out.
 - **Health Connect:** runs, walks, hikes, rides and swims are saved there too, if you want.
