@@ -2,6 +2,19 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.6.9 (24 December 2026)
+
+- **Running:** a running programme that starts from what you run now, up to a marathon, and grows a little at a time. Save routes and follow them, race your own earlier run, and see everywhere you've been on one map.
+- **Form videos:** film a set, watch it slowly next to the exercise, and check yourself. Your videos stay on your phone.
+- **Training:** treadmill and indoor rides, a run or ride as part of a workout, and breathing guided by gentle taps on your watch.
+- **Heart rate:** your own zones, or simple advice based on how easily you can talk.
+- **Body:** your weight and measurements next to your goal and your training. A reading that looks wrong waits until you say it's right.
+- **Food:** save recipes from a link, a text or a photo, and cook them step by step with timers. Caffeine and alcohol, and your own fasting hours. Correct a food once and it stays right everywhere.
+- **Health:** illness, medications and a bad night now count in your protein, water and readiness, always with the reason, and you can switch each one off.
+- **Better in every language:** more than 300 corrected texts in eight languages.
+- **Calmer pages:** nothing jumps while a page opens.
+- **Safer:** what comes in from a link, a file or a web page is checked before the app uses it.
+
 ## 0.6.8 (23 December 2026)
 
 - **Runs and routes:** maps you can save for offline, runs recorded on the watch alone, and the phone's run on your wrist. Your start, finish and private places stay out of shared routes. GPX, TCX and FIT files in and out.
