@@ -8,7 +8,7 @@
 A training and nutrition coach for Android phones and Wear OS watches.
 
 ![Status](https://img.shields.io/badge/status-private%20testing-FF6B1F)
-![Test version](https://img.shields.io/badge/test%20version-0.6.9-FF6B1F)
+![Test version](https://img.shields.io/badge/test%20version-0.7.0-FF6B1F)
 ![Platforms](https://img.shields.io/badge/Android%2014%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-9-5B5B66)
 ![Source](https://img.shields.io/badge/source-closed-5B5B66)
@@ -91,17 +91,20 @@ English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chine
 
 | Working in the test version | Being built for launch | After launch |
 |---|---|---|
-| Guided workouts, with weights from your own history | Training blocks and lighter weeks | iPhone and Apple Watch |
-| The watch app, with heart rate and rep counting | Workouts around an injury | Garmin watches |
-| Workouts built on the spot | Home screen widgets | Spoken coaching and voice control |
-| Food by barcode, label, photo, sentence or search | Friends, clubs and challenges | |
-| 37 nutrients, recipes, cook mode and the meal planner | The web app and live sync | |
+| Guided workouts, with weights from your own history | Friends, clubs and challenges | iPhone and Apple Watch |
+| The watch app, with heart rate and rep counting | The web app and live sync | Garmin watches |
+| Workouts built on the spot | More for lifters and runners | Spoken coaching and voice control |
+| Training blocks and lighter weeks | | |
+| Workouts around an injury | | |
+| Food by barcode, label, photo, sentence or search | | |
+| 37 nutrients, recipes, cook mode and the meal planner | | |
 | Coach that logs, builds, changes and undoes, also on the watch | | |
 | GPS runs, walks, hikes and rides on phone and watch, with maps | | |
 | Running programmes and saved routes | | |
-| Form videos in slow motion | | |
+| Form videos in slow motion and side by side | | |
 | Mobility and breathing | | |
 | Weight, sleep, readiness, cycle and reminders | | |
+| Home screen widgets | | |
 
 The first public release is planned for Q2 2027. See the [changelog](CHANGELOG.md) for what changed recently.
 

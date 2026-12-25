@@ -2,6 +2,19 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.7.0 (25 December 2026)
+
+- **Injuries and pain:** tap where it hurts. Your workouts go around it while your programme stays the same, and Myoza helps you back in over three weeks.
+- **Heads-ups:** at most one a day, with one thing you can do about it. Each kind has its own switch.
+- **Sleep:** last night and its stages, and the times you usually go to bed and get up.
+- **Training blocks:** weeks that build up, then a lighter week to recover. A lift that stands still gets a new exercise.
+- **On your home screen:** three widgets, for today, for this week, and one that adds a glass of water with one tap.
+- **Form videos:** two videos of an exercise side by side, so you can see what changed.
+- **Honest heart rate:** when a watch counts your steps instead of your pulse, Myoza says so and leaves those minutes out.
+- **Free for everyone:** running programmes, and routes you import to follow.
+- **Better search:** every page is found by its name, in all nine languages.
+- **Better in every language:** about 2,900 more corrected texts in eight languages.
+
 ## 0.6.9 (24 December 2026)
 
 - **Running:** a running programme that starts from what you run now, up to a marathon, and grows a little at a time. Save routes and follow them, race your own earlier run, and see everywhere you've been on one map.
