@@ -2,6 +2,22 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.8.0 (26 December 2026)
+
+- **Conditioning:** as many rounds as you can, every minute on the minute, Tabata or for time, on phone and watch, with your last score to beat.
+- **Training by percent:** weights as a share of your max, a heavy top set with lighter ones after it, and RPE or reps in reserve if you prefer them.
+- **Paste your plan:** “5x5 @80%” or a table, and Myoza turns it into a programme, on your phone and without AI.
+- **Sets per muscle and strength balance:** what each muscle gets in a week, and which lift stands back. Only ever compared with yourself.
+- **Joint lines on form videos:** lines over your joints and the time of each rep, worked out on your phone. Or ask Coach (AI) to look at a few pictures you choose.
+- **Bluetooth sensors:** chest straps, treadmills, indoor bikes, rowing machines and power meters.
+- **Way back:** see the way you came and how far it still is, on phone and watch.
+- **Morning report and training load:** how you slept, how ready you are and why, and how your last seven days compare with your usual week.
+- **Visit summary:** what you recorded, as a PDF for your doctor or physio. You choose every part.
+- **Food where you live:** portions like a ladle, a mug or a katori, a rough guess for a meal you couldn't weigh, and pots Myoza remembers.
+- **Bring your history:** from many more apps, and whole Strava or Garmin archives.
+- **What left this phone:** a list of every connection Myoza makes, who got it and what was in it.
+- **More reliable:** sets and taps on the watch are kept while the phone is away, every medication dose has its own reminder, and allergies are found in more recipes.
+
 ## 0.7.0 (25 December 2026)
 
 - **Injuries and pain:** tap where it hurts. Your workouts go around it while your programme stays the same, and Myoza helps you back in over three weeks.
