@@ -2,6 +2,18 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.10.0 (30 December 2026)
+
+- **Say it, and it's done:** tell Coach "I'm away until Sunday, no gym", "wedding on Saturday", "10K on 3 May" or "10 minutes sauna", and it's planned or noted. In nine languages, without a connection too, and on the watch. What changes many days is shown first, and everything can be undone.
+- **Beside your weight:** calories, protein, sleep, training load or steps as a second line on the chart. Side by side, never "because of".
+- **Food search forgives typing mistakes:** "chiken" finds chicken, and an allergen you chose is marked on plain foods too.
+- **Questions for your doctor:** write them down when they come to mind and put the open ones on top of the PDF for your visit. Coach (AI) never sees them.
+- **A programme as a code:** somebody next to you scans it from your screen and has their own copy, without an account or a connection.
+- **Days that know each other:** move a workout and each day says what else is on it: the run, the race, the trip.
+- **The daily check-in on your watch,** one tap for each answer, also while the phone is away.
+- **Years at a glance:** your training in months or quarters you can tap.
+- **Smaller and quicker:** a good fifth less to install, and it opens sooner.
+
 ## 0.9.0 (30 December 2026)
 
 - **Goals:** up to three, such as a lift, a distance or a race time. Myoza works out from your log how far you are.
