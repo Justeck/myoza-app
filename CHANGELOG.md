@@ -2,6 +2,25 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.9.0 (30 December 2026)
+
+- **Goals:** up to three, such as a lift, a distance or a race time. Myoza works out from your log how far you are.
+- **Recaps:** every month and every year in your own numbers, with trends, highlights and milestones. Share one as a picture; food, sleep and weight stay off it unless you add them.
+- **Races and events:** training gets lighter before a race, the day itself stays free, and afterwards there is a plan for the easy days. Powerlifting meets get attempts worked out from your own heavy sets.
+- **Keep what you have:** for busy weeks, your programme shrinks to its main lifts on one or two short days, then comes back whole.
+- **Travel and several gyms:** workouts fitted to a hotel gym or to no equipment, and weights kept apart for each gym.
+- **Lab results:** your blood tests in one place, each value beside your own lab's range. Myoza judges none of them.
+- **Strong for life:** programmes for legs, grip and balance, five tests, and a list of what you still want to do at 80. No score and no "body age".
+- **Sleep plan, journal and recovery:** one small habit a week, a sentence a day that Myoza never reads, and sauna, cold water or foam rolling with a timer.
+- **A bigger day ahead:** a wedding or a long dinner gets more, the days before a little less.
+- **Food without counting:** put the calories away and tick up to three things instead.
+- **Your cycle, your way:** from regular to menopause, with a lock of its own.
+- **Weighted walks, hot days and climbs:** what you carry counts, a hot day turns a hard run into an easy one, and phone and watch tell you before a climb.
+- **Training in your calendar:** your workouts, runs and races beside everything else you have planned.
+- **Look around first:** try Myoza with an invented person's three months before you answer a single question.
+- **More themes, app icons and a figure that looks like you.**
+- **More reliable:** records are checked against everything you did before, a shared route hides where you set off even when the GPS began in the wrong place, and food search knows that "rice" means cooked rice.
+
 ## 0.8.0 (26 December 2026)
 
 - **Conditioning:** as many rounds as you can, every minute on the minute, Tabata or for time, on phone and watch, with your last score to beat.
