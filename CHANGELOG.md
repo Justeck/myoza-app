@@ -2,6 +2,18 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.11.0 (31 December 2026)
+
+- **Swim by sets:** put a swim together on the phone, such as 4 × 50 easy and 8 × 100 with a start every 2:00, and your watch leads you through it. It counts the lengths and taps your wrist when to go, so there is nothing to touch in the water.
+- **Music on your watch:** play, skip and volume one swipe from your set or your run.
+- **The last of the battery:** at 15 % the watch offers to go on more sparingly, and a run is saved before the watch gives up.
+- **Two at one bar:** put in the other weight once and see which plates to change each time, there and back.
+- **Timed workouts in plain words:** "AMRAP 12 with 5 burpees and 10 push-ups" becomes a workout, from a pasted plan or from Coach, also without a connection.
+- **A race with hills:** give it your route and a goal time, and every climb and descent gets its own pace, on your wrist on the day.
+- **A shopping list for the days ahead:** only what is still to come, as far as you choose.
+- **A backup that grows with you:** years of training and food fit, and only what changed goes up.
+- **Easier to use with a screen reader:** every page was gone through, and charts and the body map are read out.
+
 ## 0.10.0 (30 December 2026)
 
 - **Say it, and it's done:** tell Coach "I'm away until Sunday, no gym", "wedding on Saturday", "10K on 3 May" or "10 minutes sauna", and it's planned or noted. In nine languages, without a connection too, and on the watch. What changes many days is shown first, and everything can be undone.

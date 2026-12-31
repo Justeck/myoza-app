@@ -8,7 +8,7 @@
 A training and nutrition coach for Android phones and Wear OS watches.
 
 ![Status](https://img.shields.io/badge/status-private%20testing-FF6B1F)
-![Test version](https://img.shields.io/badge/test%20version-0.10.0-FF6B1F)
+![Test version](https://img.shields.io/badge/test%20version-0.11.0-FF6B1F)
 ![Platforms](https://img.shields.io/badge/Android%2014%2B-Wear%20OS%204%2B-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-9-5B5B66)
 ![Source](https://img.shields.io/badge/source-closed-5B5B66)
@@ -101,6 +101,7 @@ English, Italian, German, French, Spanish, Portuguese, Russian, Arabic and Chine
 | 37 nutrients, recipes, cook mode and the meal planner | | |
 | Coach that logs, builds, changes and undoes, also on the watch | | |
 | GPS runs, walks, hikes and rides on phone and watch, with maps | | |
+| Pool swims, led set by set by the watch | | |
 | Running programmes and saved routes | | |
 | Form videos in slow motion and side by side | | |
 | Mobility and breathing | | |
