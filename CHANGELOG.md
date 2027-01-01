@@ -2,6 +2,18 @@
 
 Myoza is in private testing. These are all the test versions since the first one, newest first.
 
+## 0.12.0 (1 January 2027)
+
+- **Gym card on your watch:** keep your gym card or event code in Myoza, large and bright, on your phone and on your wrist, also when the phone is in the locker.
+- **Stay easy:** a tap on your wrist when your heart rate leaves the easy zone, and one more when it's back.
+- **Every training day its own length:** 30 minutes on Tuesday, 75 on Saturday. Short days keep the main lifts, long days get more sets.
+- **Eating on the way:** say what you take on a long run or ride and how often. You feel a tap when it's time, and one touch puts it in your diary.
+- **Mark this spot:** the car, the water, the turn-off, with the way back to it. Only you ever see your spots.
+- **A distance for the year,** such as 1,000 km in 2027, and a word when today's run is a big step up from your last month.
+- **A race on another day:** your running programme moves along, and no week gets harder for it.
+- **"New watch or an update?":** when your numbers jump and stay there, Myoza asks, and learns your usual again from that day.
+- **Every page in all nine languages, looked at one by one,** also with the largest text and on a small phone.
+
 ## 0.11.0 (31 December 2026)
 
 - **Swim by sets:** put a swim together on the phone, such as 4 × 50 easy and 8 × 100 with a start every 2:00, and your watch leads you through it. It counts the lengths and taps your wrist when to go, so there is nothing to touch in the water.
